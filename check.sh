@@ -2,6 +2,7 @@
 # Usage: ./check.sh [+toolchain]
 set -e
 cd "$(dirname "$0")"
+export RUSTFLAGS="--emit=llvm-ir -Csymbol-mangling-version=v0"
 rustc "$@" --version
 cargo "$@" clean --quiet --target-dir target
 cargo "$@" build --release --quiet --target-dir target
