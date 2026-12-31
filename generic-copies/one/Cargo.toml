@@ -1,0 +1,8 @@
+[package]
+name = "one"
+version = "0.0.0"
+edition.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+generic = { path = "../generic" }
